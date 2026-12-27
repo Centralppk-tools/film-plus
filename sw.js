@@ -1,4 +1,4 @@
-const CACHE_NAME = 'film_plus_shell_v1.1.0';
+const CACHE_NAME = 'film_plus_shell_v1.1.1';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
