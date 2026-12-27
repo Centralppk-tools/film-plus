@@ -4,13 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="referrer" content="no-referrer" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="theme-color" content="#070709" />
+  <meta name="application-version" content="1.1.0" />
   <title>Фильм+</title>
   <link rel="manifest" href="manifest.json" />
-  <script type="module" crossorigin src="/film-plus/assets/index-BpKOuy2o.js"></script>
-  <link rel="stylesheet" crossorigin href="/film-plus/assets/index-BsTOY4Al.css">
+  <script type="module" crossorigin src="/film-plus/assets/index-UpWusCPI.js"></script>
+  <link rel="stylesheet" crossorigin href="/film-plus/assets/index-CbHfP5nt.css">
 </head>
 <body class="app-body min-h-screen antialiased">
 
@@ -118,13 +121,10 @@
 
     <div class="modal-sheet">
       <div class="player-top-bar">
-        <div id="playerSourceSwitch" class="source-switch" role="tablist" aria-label="Источник плеера">
-          <button type="button" class="source-switch-btn source-switch-btn-active" data-player-id="collaps" role="tab">
-            Collaps
-          </button>
-          <button type="button" class="source-switch-btn" data-player-id="alloha" role="tab">
-            Alloha
-          </button>
+        <span id="activeSource" class="mr-auto text-xs font-medium text-orange-300" aria-live="polite"></span>
+        <div class="source-switch">
+          <button type="button" class="source-switch-btn" id="retryPlayer">Повторить</button>
+          <button type="button" class="source-switch-btn" id="alternatePlayer">Другой источник</button>
         </div>
       </div>
 
